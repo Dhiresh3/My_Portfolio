@@ -192,7 +192,7 @@ export default function App() {
     const target = document.getElementById(sectionId);
     if (!target) return;
     if (lenisRef.current) {
-      lenisRef.current.scrollTo(target, { offset: -86 });
+      lenisRef.current.scrollTo(target, { offset: -80 });
     } else {
       target.scrollIntoView({ behavior: 'smooth' });
     }

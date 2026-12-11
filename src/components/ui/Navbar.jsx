@@ -53,7 +53,7 @@ export default function Navbar({ activeSection, onNavigate }) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <nav
           aria-label="Primary Navigation"
-          className={`mt-3 flex items-center justify-between rounded-2xl px-4 py-3 transition-all duration-300 sm:px-6 ${
+          className={`mt-2 sm:mt-3 flex items-center justify-between rounded-2xl px-3 py-2 sm:px-4 sm:py-3 transition-all duration-300 sm:px-6 ${
             scrolled
               ? 'glass-nav shadow-lg shadow-cyan-950/10'
               : 'bg-white/45 backdrop-blur-md border border-cyan-700/10'
@@ -63,13 +63,13 @@ export default function Navbar({ activeSection, onNavigate }) {
           <a
             href="#home"
             onClick={(e) => handleLinkClick(e, 'home')}
-            className="group flex items-center gap-2.5 focus:outline-none"
+            className="group flex items-center gap-2 sm:gap-2.5 focus:outline-none"
           >
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#0F172A] text-cyan-300 shadow-sm transition-transform duration-300 group-hover:scale-105">
-              <Terminal className="h-4 w-4" />
+            <span className="flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-xl bg-[#0F172A] text-cyan-300 shadow-sm transition-transform duration-300 group-hover:scale-105">
+              <Terminal className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
             </span>
             <div className="flex flex-col">
-              <span className="font-display text-base font-bold tracking-tight text-[#0F172A] sm:text-lg">
+              <span className="font-display text-sm sm:text-base font-bold tracking-tight text-[#0F172A] sm:text-lg">
                 {PERSONAL_INFO.brandName}
               </span>
               <span className="hidden font-mono text-[10px] font-medium uppercase tracking-wider text-cyan-800 sm:block">
@@ -111,9 +111,9 @@ export default function Navbar({ activeSection, onNavigate }) {
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-cyan-800/15 bg-white/75 text-[#0F172A] transition hover:bg-white lg:hidden"
+            className="inline-flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-xl border border-cyan-800/15 bg-white/75 text-[#0F172A] transition hover:bg-white lg:hidden"
           >
-            {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+            {mobileOpen ? <X className="h-4 w-4 sm:h-5 sm:w-5" /> : <Menu className="h-4 w-4 sm:h-5 sm:w-5" />}
           </button>
         </nav>
 
@@ -125,7 +125,7 @@ export default function Navbar({ activeSection, onNavigate }) {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: -10, scale: 0.98 }}
               transition={{ duration: 0.2 }}
-              className="glass-card-strong mt-2 overflow-hidden rounded-2xl p-3 lg:hidden"
+              className="glass-card-strong mt-2 overflow-hidden rounded-2xl p-2.5 lg:hidden"
             >
               <div className="grid gap-1">
                 {NAV_ITEMS.map((item) => {
@@ -135,7 +135,7 @@ export default function Navbar({ activeSection, onNavigate }) {
                       key={item.id}
                       href={`#${item.id}`}
                       onClick={(e) => handleLinkClick(e, item.id)}
-                      className={`flex items-center justify-between rounded-xl px-4 py-2.5 text-sm font-medium transition ${
+                      className={`flex items-center justify-between rounded-xl px-3 py-2 text-xs sm:text-sm font-medium transition ${
                         isActive
                           ? 'bg-cyan-500/15 font-semibold text-cyan-950'
                           : 'text-slate-700 hover:bg-white/60'
