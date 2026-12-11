@@ -64,7 +64,7 @@ export default function HeroSection({ onNavigate }) {
               <span className="font-semibold text-[#0F172A]">
                 {PERSONAL_INFO.institution}
               </span>
-              . Focused on scalable full-stack web architecture, AI &amp; computer vision workflows,
+              . Focused on scalable full-stack web architecture, website development,
               and embedded IoT robotics.
             </p>
 

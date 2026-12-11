@@ -6,6 +6,7 @@ import {
   MapPin,
   ArrowUp,
   GraduationCap,
+  FileText,
 } from 'lucide-react';
 import { PERSONAL_INFO } from '../../data/portfolioData';
 import { GithubIcon, LinkedinIcon } from '../ui/SocialIcons';
@@ -138,6 +139,29 @@ export default function ContactSection({ onNavigate }) {
                     </div>
                     <span className="font-mono text-xs font-semibold text-cyan-800">Open →</span>
                   </a>
+
+                  {/* Resume */}
+                  <a
+                    href={PERSONAL_INFO.resume}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-between rounded-2xl border border-cyan-800/15 bg-white/75 p-4 transition hover:border-cyan-500/50 hover:bg-white"
+                  >
+                    <div className="flex items-center gap-3">
+                      <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-cyan-500/15 text-cyan-800">
+                        <FileText className="h-5 w-5" />
+                      </span>
+                      <div>
+                        <p className="font-mono text-[10px] font-semibold uppercase tracking-wider text-slate-500">
+                          Resume
+                        </p>
+                        <p className="text-sm font-semibold text-[#0F172A]">
+                          View / download CV
+                        </p>
+                      </div>
+                    </div>
+                    <span className="font-mono text-xs font-semibold text-cyan-800">Open →</span>
+                  </a>
                 </div>
               </div>
 
@@ -169,7 +193,16 @@ export default function ContactSection({ onNavigate }) {
             </p>
           </div>
 
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <a
+              href={PERSONAL_INFO.resume}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex h-10 items-center gap-1.5 rounded-xl border border-cyan-500/40 bg-cyan-50 px-3.5 font-mono text-xs font-semibold text-cyan-900 transition hover:-translate-y-0.5 hover:border-cyan-600 hover:bg-cyan-100"
+            >
+              <FileText className="h-3.5 w-3.5" />
+              <span>Resume</span>
+            </a>
             <a
               href={PERSONAL_INFO.linkedin}
               target="_blank"

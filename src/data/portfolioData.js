@@ -16,10 +16,12 @@ export const PERSONAL_INFO = {
   email: 'dhireshmargaj@gmail.com',
   github: 'https://github.com/Dhiresh3',
   linkedin: 'https://www.linkedin.com/in/dhiresh-margaj-191530357/',
+  resume:
+    'https://drive.google.com/file/d/1amPEcqfeiUQHUEZLquMHLT-0IjT2fmoQ/view?usp=sharing',
   profileImage: '/media/profile-dhiresh.jpg',
   typedRoles: [
     'Full-Stack Software Engineer',
-    'AI & Computer Vision Builder',
+    'Website Developer',
     'Python & Automation Developer',
     'IoT & Robotics Prototyper',
   ],
@@ -40,7 +42,7 @@ export const ABOUT_ME_STATEMENT = {
   quickFacts: [
     { label: 'Education', value: 'B.E. Computer Engineering' },
     { label: 'Institution', value: 'Rajiv Gandhi Institute of Technology' },
-    { label: 'Core Focus', value: 'Full-Stack · Website Developer · Modular Systems' },
+    { label: 'Core Focus', value: 'Full-Stack · Website developer · Modular Systems' },
     { label: 'Interests', value: 'Coding · Robotics · Mathematics' },
   ],
 };
